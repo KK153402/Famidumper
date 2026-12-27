@@ -22,7 +22,7 @@
 | `FamiDumper_v1.2.0_win-x64.zip` | Windows アプリ（展開して `FamiDumper.exe` を実行） |
 | `firmware.uf2` | 基板のファームウェア v4.5（**v4.4 以前をお使いの方は更新してください**。手順は[下記](#ファームウェアの更新)） |
 
-基板は BOOTH で頒布しています：【要記入：BOOTH の商品 URL】
+基板は BOOTH で頒布しています：【[要記入：BOOTH の商品 URL](https://kk153402.booth.pm/items/8930522)】
 
 ---
 
